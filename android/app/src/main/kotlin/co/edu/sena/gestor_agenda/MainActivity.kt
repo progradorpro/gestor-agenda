@@ -1,0 +1,5 @@
+package co.edu.sena.gestor_agenda
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
