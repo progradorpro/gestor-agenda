@@ -6,8 +6,8 @@ Aplicación móvil y web en **Flutter** para organizar eventos en un calendario.
 | Recurso | URL |
 | :--- | :--- |
 | 🌐 App web (GitHub Pages) | https://progradorpro.github.io/gestor-agenda/ |
-| ⚙️ API REST (Vercel) | `API_URL_AQUI` |
-| 📖 Documentación de la API (Swagger) | `API_URL_AQUI/docs` |
+| ⚙️ API REST (Vercel) | `https://gestor-agenda-api-topaz.vercel.app` |
+| 📖 Documentación de la API (Swagger) | `https://gestor-agenda-api-topaz.vercel.app/docs` |
 
 ## ✨ Funcionalidades
 - 📆 **Calendario mensual interactivo** con puntos de color en los días que tienen eventos.
